@@ -77,7 +77,7 @@ function App() {
     <section id="about">
       <div className="about-grid">
         <div data-aos = "fade-right" className="about-img">
-          <img src="about-img.png" alt="about-us-image" />
+          <img src="about-img.png" alt="about-us-image" loading = "lazy" />
         </div>
         <div data-aos = "fade-left" className="about-text">
           <h4 className="sub-head"><GoDash className="dash" /> Who We Are <GoDash /></h4>
@@ -200,6 +200,7 @@ Our team is committed to delivering quality service that ensures a spotless and 
           src="room.jpg"
           alt="Professional cleaning"
           className="w-full h-full object-cover"
+          loading = "lazy"
         />
       </SwiperSlide>
       <SwiperSlide>
@@ -207,6 +208,7 @@ Our team is committed to delivering quality service that ensures a spotless and 
           src="office.jpg"
           alt="Office cleaning"
           className="w-full h-full object-cover"
+          loading = "lazy"
         />
       </SwiperSlide>
       <SwiperSlide>
@@ -214,6 +216,7 @@ Our team is committed to delivering quality service that ensures a spotless and 
           src="window.jpg"
           alt="Home cleaning"
           className="w-full h-full object-cover"
+          loading = "lazy"
         />
       </SwiperSlide>
     </Swiper>
@@ -229,7 +232,7 @@ Our team is committed to delivering quality service that ensures a spotless and 
       <div className='testimonial-grid'>
         <div data-aos = "fade-up" className='testimonial-card'>
           <div className='image-div'>
-           <img src="/white-man.jpg" alt="" />
+           <img src="/white-man.jpg" alt="" loading = "lazy" />
           </div>
           <div className='content'>
           <p><FaStar className='star'/> <FaStar className='star'/> <FaStar className='star' /> <FaStar className='star' /> <FaStar className='star'/></p>
@@ -247,7 +250,7 @@ Our team is committed to delivering quality service that ensures a spotless and 
         </div>
          <div data-aos = "fade-up" className='testimonial-card middle'>
           <div className='image-div'>
-          <img src="/black-man.jpg" alt="" />
+          <img src="/black-man.jpg" alt="" loading = "lazy" />
           </div>
           <div className='content'>
           <p><FaStar className='star'/> <FaStar className='star' /> <FaStar className='star'/> <FaStar className='star'/> <FaStar className='star'/></p>
@@ -265,7 +268,7 @@ Our team is committed to delivering quality service that ensures a spotless and 
         </div> 
         <div data-aos = "fade-up" className='testimonial-card'>
           <div className='image-div'>
-          <img src="/woman.jpg" alt="" />
+          <img src="/woman.jpg" alt="" loading = "lazy" />
 
           </div>
           <div className='content'>
