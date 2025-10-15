@@ -308,7 +308,7 @@ Our team is committed to delivering quality service that ensures a spotless and 
           <input placeholder="First Name" type="text" />
           <input placeholder="Last Name" type="text" />
           </div>
-          <input type="date" />
+          <input placeholder="Pick A Date" type="date" />
           <input placeholder="Email" type="email" />
           <textarea cols={15} rows={10} placeholder="Send Us A Message" name="" id=""></textarea>
           <input className="submit" type="submit" />
